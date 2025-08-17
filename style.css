@@ -1,0 +1,13 @@
+body{
+    margin-left: 2%;
+    margin-right: 5%;
+}
+img{
+    width: 25%;
+    border-radius: 10%;
+}
+
+p{
+    font-family: Courier;
+    color: blue;
+}
